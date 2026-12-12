@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>We Love Codeberg - Apps from Codeberg</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  color: #fff;
+  min-height: 100vh;
+}
+header {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+.logo {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  filter: drop-shadow(0 0 20px rgba(255, 212, 0, 0.4));
+}
+h1 {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #FFD400, #FF9D00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+.subtitle { opacity: 0.7; font-size: 1.1rem; }
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 25px;
+  transition: all 0.3s;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+.card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 212, 0, 0.5);
+  box-shadow: 0 15px 40px rgba(255, 212, 0, 0.25);
+}
+.card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #FFD400;
+}
+.card p {
+  opacity: 0.8;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  min-height: 60px;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #FFD400, #FF9D00);
+  color: #0f0c29;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+.btn:hover { transform: scale(1.05); }
+.btn-outline {
+  background: transparent;
+  border: 2px solid #FFD400;
+  color: #FFD400;
+}
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  opacity: 0.5;
+  font-size: 0.9rem;
+}
+@media (max-width: 768px) {
+  h1 { font-size: 2rem; }
+  .logo { width: 90px; height: 90px; }
+  .grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="We Love Logo" class="logo">
+  <h1>We Love Codeberg</h1>
+  <p class="subtitle">Flathub Apps hosted on Codeberg, updated November 29, 2026</p>
+</header>
+
+<div class="container">
+  <div class="grid">
+
+    <!-- AntiBillard -->
+    <div class="card">
+      <h3>AntiBillard</h3>
+      <p>Billiards: round table, square balls.</p>
+      <a href="https://flathub.org/apps/page.codeberg.maerchenfeeimgarten.AntiBillard" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/MaerchenfeeimGarten/AntiBillard" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Attack Vector Alpha -->
+    <div class="card">
+      <h3>Attack Vector Alpha</h3>
+      <p>Defend the core from orbital assaults.</p>
+      <a href="https://flathub.org/apps/page.codeberg.jaerrib.attack-vector-alpha" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/jaerrib/attack-vector-alpha" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Azul Box -->
+    <div class="card">
+      <h3>Azul Box</h3>
+      <p>audio/video conversion and youtube downloader.</p>
+      <a href="https://flathub.org/apps/page.codeberg.tahoso.azul-box" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/Tahoso/azul-box" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Censor -->
+    <div class="card">
+      <h3>Censor</h3>
+      <p>Redact PDF documents.</p>
+      <a href="https://flathub.org/apps/page.codeberg.censor.Censor" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/censor" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Chapterize -->
+    <div class="card">
+      <h3>Chapterize</h3>
+      <p>Create and edit audiobooks.</p>
+      <a href="https://flathub.org/apps/page.codeberg.snensmens.Chapterize" target="_blank" class="btn">Flathub</a>
+      <a href="hhttps://codeberg.org/snensmens/Chapterize" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+    
+    <!-- CoMaps Card -->
+    <div class="card">
+      <h3>CoMaps</h3>
+      <p>Free offline maps for everyone.</p>
+      <a href="https://flathub.org/apps/app.comaps.comaps" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/comaps" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- DeltaTouch Card -->
+    <div class="card">
+      <h3>DeltaTouch</h3>
+      <p>Decentralized secure messenger.</p>
+      <a href="https://flathub.org/apps/page.codeberg.lk108.deltatouch" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/lk108/deltatouch" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- DnD Dice Roller Card -->
+    <div class="card">
+      <h3>DnD Dice Roller</h3>
+      <p>DnD dice rolling application for the COSMIC™ desktop.</p>
+      <a href="https://flathub.org/apps/page.codeberg.friedrich.DND-Dice-Roller" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/Friedrich/dnd-dice-roller" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- DOORS app Card -->
+    <div class="card">
+      <h3>DOORS app</h3>
+      <p>a puzzle game.</p>
+      <a href="https://flathub.org/apps/page.codeberg.maerchenfeeimgarten.doors_app" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/MaerchenfeeimGarten/doors_app" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Escritoire Card -->
+    <div class="card">
+      <h3>Escritoire</h3>
+      <p>Write letters with confidence.</p>
+      <a href="https://flathub.org/apps/page.codeberg.dudenix.escritoire" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/dudenix/escritoire" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Facetracker -->
+    <div class="card">
+      <h3>Facetracker</h3>
+      <p>Face tracking made easy.</p>
+      <a href="https://flathub.org/apps/de.z_ray.Facetracker" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/ZRayEntertainment/Facetracker" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+    
+    <!-- Filmbook Card -->
+    <div class="card">
+      <h3>Filmbook</h3>
+      <p>Track analog film usage in cameras.</p>
+      <a href="https://flathub.org/apps/page.codeberg.bjawebos.Filmbook" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/bjawebos/filmbook" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Find Billy! Card -->
+    <div class="card">
+      <h3>Find Billy!</h3>
+      <p>A pixel art 2d platformer game.</p>
+      <a href="https://flathub.org/apps/page.codeberg.papojari.Find_Billy" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/annaaurora/Find-Billy" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- foot Card -->
+    <div class="card">
+      <h3>foot</h3>
+      <p>The fast, lightweight and minimalistic Wayland terminal emulator.</p>
+      <a href="https://flathub.org/apps/page.codeberg.dnkl.foot" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/dnkl/foot" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Friction Card-->
+    <div class="card">
+      <h3>Friction</h3>
+      <p>Motion graphics and animation.</p>
+      <a href="https://flathub.org/apps/graphics.friction.Friction" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/friction/friction" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Gamepad Mirror Card -->
+    <div class="card">
+      <h3>Gamepad Mirror</h3>
+      <p>Visualize your gamepad's inputs.</p>
+      <a href="https://flathub.org/apps/page.codeberg.vendillah.GamepadMirror" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/vendillah/GamepadMirror" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Geobug Card -->
+    <div class="card">
+      <h3>Geobug</h3>
+      <p>Check your location and save it to a GPX track.</p>
+      <a href="https://flathub.org/apps/page.codeberg.tpikonen.geobug" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/tpikonen/geobug" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Gitte Card -->
+    <div class="card">
+      <h3>Gitte</h3>
+      <p>Simple graphical Git interface for GNOME.</p>
+      <a href="https://flathub.org/apps/de.wwwtech.gitte" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/ckruse/Gitte" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Glerm Card -->
+    <div class="card">
+      <h3>Glerm</h3>
+      <p>A puzzle game.</p>
+      <a href="https://flathub.org/apps/page.codeberg.gwync.glerm" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/gwync/glerm" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- godl -->
+    <div class="card">
+      <h3>godl</h3>
+      <p>Godot version manager.</p>
+      <a href="https://flathub.org/apps/dev.fishies.godl" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/fishn/godl" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Griddle -->
+    <div class="card">
+      <h3>Griddle</h3>
+      <p>Solve picture logic puzzles.</p>
+      <a href="https://flathub.org/apps/page.codeberg.petsoi.griddle" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/petsoi/griddle" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Imaginer Card -->
+    <div class="card">
+      <h3>Imaginer</h3>
+      <p>Imagine with AI.</p>
+      <a href="https://flathub.org/apps/page.codeberg.Imaginer.Imaginer" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/Imaginer/Imaginer" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Inscriptions -->
+    <div class="card">
+      <h3>Inscriptions</h3>
+      <p>Translate text elegantly.</p>
+      <a href="https://flathub.org/apps/page.codeberg.elly_code.inscriptions" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/elly-code/inscriptions" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+ 
+    <!-- iQPuzzle -->
+    <div class="card">
+      <h3>iQPuzzle</h3>
+      <p>Challenging pentomino puzzle.</p>
+      <a href="https://flathub.org/apps/page.codeberg.elth0r0.iqpuzzle" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/ElTh0r0/iqpuzzle" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Karoto Shopping List Card -->
+    <div class="card">
+      <h3>Karoto Shopping List</h3>
+      <p>A shopping list app for Linux mobile</p>
+      <a href="https://flathub.org/apps/page.codeberg.DrRac27.Karoto" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/DrRac27/karoto" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>    
+
+    <!-- Kepublicity -->
+    <div class="card">
+      <h3>Kepublicity</h3>
+      <p>Create Kobo-formatted ebooks</p>
+      <a href="https://flathub.org/apps/me.nathandyer.Kepublicity" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/nathandyer/Kepublicity" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>    
+
+    <!-- Keyoxide -->
+    <div class="card">
+      <h3>Keyoxide</h3>
+      <p>Verify decentralized cryptographic identities on the go</p>
+      <a href="https://flathub.org/apps/org.keyoxide.Keyoxide" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/Berker/keyoxide-flutter" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>    
+    
+    <!-- Lada Card -->
+    <div class="card">
+      <h3>Lada</h3>
+      <p>Recover pixelated adult videos</p>
+      <a href="https://flathub.org/apps/net.codelogistics.letters" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/eyekay/letters" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Letters -->
+    <div class="card">
+      <h3>Letters</h3>
+      <p>Word processor for GNOME</p>
+      <a href="https://flathub.org/apps/io.github.ladaapp.lada" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/ladaapp/lada" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+    
+    <!-- libre-menu-editor Card -->
+    <div class="card">
+      <h3>libre-menu-editor</h3>
+      <p>Customize the menu.</p>
+      <a href="https://flathub.org/apps/page.codeberg.libre_menu_editor.LibreMenuEditor" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/libre-menu-editor/libre-menu-editor" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>  
+
+    <!-- Librerama Card -->
+    <div class="card">
+      <h3>Librerama</h3>
+      <p>A free/libre collection of fast-paced mini-games.</p>
+      <a href="https://flathub.org/apps/page.codeberg.yeldham.Librerama" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/Librerama/" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Librewolf -->
+    <div class="card">
+      <h3>Librewolf</h3>
+      <p>Web Browser.</p>
+      <a href="https://flathub.org/apps/io.gitlab.librewolf-community" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/librewolf " target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>    
+
+    <!-- LocalSend Card -->
+    <div class="card">
+      <h3>LocalSend</h3>
+      <p>Share files to nearby devices.</p>
+      <a href="https://flathub.org/apps/org.localsend.localsend_app" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/localsend" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Meshy -->
+    <div class="card">
+      <h3>Meshy</h3>
+      <p>MeshCore - Mesh Network Client.</p>
+      <a href="https://flathub.org/apps/page.codeberg.sesivany.Meshy" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/sesivany/meshy" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- muttum -->
+    <div class="card">
+      <h3>muttum</h3>
+      <p>Guess a word in few attempts.</p>
+      <a href="https://flathub.org/apps/org.muttum.muttum" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/muttum/muttum" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+    
+    <!-- Nucleus Card -->
+    <div class="card">
+      <h3>Nucleus</h3>
+      <p>Browse the chemical elements.</p>
+      <a href="https://flathub.org/apps/page.codeberg.lo_vely.Nucleus" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/lo-vely/nucleus" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- OpaqueFiles Card -->
+    <div class="card">
+      <h3>OpaqueFiles</h3>
+      <p>File encryption software for cloud storage.</p>
+      <a href="https://flathub.org/apps/page.codeberg.cozyowl.OpaqueFileso" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/cozyOwl/OpaqueFiles" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Open Alert Viewer -->
+    <div class="card">
+      <h3>Open Alert Viewer</h3>
+      <p>Fetch and display server alerts.</p>
+      <a href="https://flathub.org/apps/studio.okcode.open_alert_viewer" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/leaf-node/open_alert_viewer" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+    
+    <!-- Outfly Card -->
+    <div class="card">
+      <h3>Outfly</h3>
+      <p>Breathtaking 3D space game in the rings of Jupiter.</p>
+      <a href="https://flathub.org/apps/page.codeberg.outfly.outfly" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/cozyOwl/OpaqueFiles" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Picture of the Day -->
+    <div class="card">
+      <h3>Picture of the Day</h3>
+      <p>Your daily wallpaper.</p>
+      <a href="https://flathub.org/apps/de.swsnr.pictureoftheday" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/swsnr/picture-of-the-day" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- QCanvas -->
+    <div class="card">
+      <h3>QCanvas</h3>
+      <p>View courses from Canvas LMS.</p>
+      <a href="https://flathub.org/apps/io.github.qcanvas.QCanvasApp" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/QCanvas/QCanvas" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Reminduck -->
+    <div class="card">
+      <h3>Reminduck</h3>
+      <p>Remember your stuff in an adorably annoying way.</p>
+      <a href="https://flathub.org/apps/page.codeberg.elly_code.reminduck" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/elly-code/reminduck" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+    
+    <!-- RNGremlin -->
+    <div class="card">
+      <h3>RNGremlin</h3>
+      <p>Solo TTRPG dice roller.</p>
+      <a href="https://flathub.org/apps/page.codeberg.jaerrib.RNGremlin" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/jaerrib/RNGremlin" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+    
+    <!-- Samaya Card -->
+    <div class="card">
+      <h3>Samaya</h3>
+      <p>Timekeeper for your tasks.</p>
+      <a href="https://flathub.org/apps/io.github.redddfoxxyy.samaya" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/lockedmutex/samaya" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Satellite Card -->
+    <div class="card">
+      <h3>Satellite</h3>
+      <p>Check your GPS reception and save your tracks.</p>
+      <a href="https://flathub.org/apps/page.codeberg.tpikonen.satellite" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/tpikonen/satellite" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Sly -->
+    <div class="card">
+      <h3>Sly</h3>
+      <p>Edit your images easily.</p>
+      <a href="https://flathub.org/apps/page.kramo.Sly" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/Sly/Sly" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+   
+    <!-- SNUX Card -->
+    <div class="card">
+      <h3>SNUX</h3>
+      <p>Simple snake game.</p>
+      <a href="https://flathub.org/apps/page.codeberg.ilijaculap.snux" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/ilijaculap/snux" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Stencil -->
+    <div class="card">
+      <h3>Stencil</h3>
+      <p>Rename batches of files.</p>
+      <a href="https://flathub.org/apps/me.fouquet.Stencil" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/fouquet/Stencil" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div> 
+
+    <!-- TerraTactician Expandoria Card -->
+    <div class="card">
+      <h3>TerraTactician Expandoria</h3>
+      <p>Hexagon based logic game.</p>
+      <a href="https://flathub.org/apps/page.codeberg.terratactician_expandoria.game" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/terratactician-expandoria/game" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Tessera -->
+    <div class="card">
+      <h3>Tessera</h3>
+      <p>Mosaic Generator (QR Code).</p>
+      <a href="https://flathub.org/apps/fr.ethal.tessera" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/ethal/tessera" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+    
+    <!-- Timetable -->
+    <div class="card">
+      <h3>Timetable</h3>
+      <p>View your WebUntis timetable.</p>
+      <a href="https://flathub.org/apps/page.codeberg.ostfriese4.Untis" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/ostfriese4/untis" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Transition -->
+    <div class="card">
+      <h3>Transition</h3>
+      <p>Simple multimedia to audio conversion.</p>
+      <a href="https://flathub.org/apps/page.codeberg.grinka.Transition" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/grinka/transition" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Tuba -->
+    <div class="card">
+      <h3>Tuba</h3>
+      <p>Browse the Fediverse.</p>
+      <a href="https://flathub.org/apps/dev.geopjr.Tuba" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/GeopJr/Tuba" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Turn On -->
+    <div class="card">
+      <h3>Turn On</h3>
+      <p>Turn on devices in your network.</p>
+      <a href="https://flathub.org/apps/de.swsnr.turnon" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/swsnr/turnon" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+      
+    <!-- Typesetter Card -->
+    <div class="card">
+      <h3>Typesetter</h3>
+      <p>Minimalistischer Typst Editor.</p>
+      <a href="https://flathub.org/apps/net.trowell.typesetter" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/haydn/typesetter" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Vinyl Card -->
+    <div class="card">
+      <h3>Vinyl</h3>
+      <p>Elegant music player.</p>
+      <a href="https://flathub.org/apps/page.codeberg.M23Snezhok.Vinyl" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/M23Snezhok/Vinyl" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Web Apps Card -->
+    <div class="card">
+      <h3>Web Apps</h3>
+      <p>Install websites as apps.</p>
+      <a href="https://flathub.org/apps/net.codelogistics.webapps" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/eyekay/webapps" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+    
+    <!-- Words! Card -->
+    <div class="card">
+      <h3>Words!</h3>
+      <p>Have fun guessing Words.</p>
+      <a href="https://flathub.org/apps/page.codeberg.petsoi.words" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/petsoi/words" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+
+    <!-- Yt Downloader Card -->
+    <div class="card">
+      <h3>Yt Downloader</h3>
+      <p>Download videos and music from various sources.</p>
+      <a href="https://flathub.org/apps/page.codeberg.impromptux.ytdl-gui" target="_blank" class="btn">Flathub</a>
+      <a href="https://codeberg.org/impromptux/ytdl-gui" target="_blank" class="btn btn-outline">Codeberg</a>
+    </div>
+      
+  </div>
+</div>
+
+<footer>
+  Made with ❤️ | FOSS only
+</footer>
+
+</body>
+</html>
